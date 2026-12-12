@@ -1,0 +1,121 @@
+food,model,h,MAPE,features
+maize_meal,naive,1,5.3764845761090285,-
+maize_meal,naive,2,7.654636498296019,-
+maize_meal,naive,3,9.802378172934167,-
+maize_meal,rainfall rule,1,5.601561542418515,-
+maize_meal,rainfall rule,2,7.903343282967067,-
+maize_meal,rainfall rule,3,10.109720308758254,-
+maize_meal,XGBoost,1,6.632532829955124,price_only
+maize_meal,XGBoost,2,10.127288934455704,price_only
+maize_meal,XGBoost,3,11.696197871021695,price_only
+maize_meal,XGBoost,1,6.469033518136566,+fuel
+maize_meal,XGBoost,2,8.542110989077443,+fuel
+maize_meal,XGBoost,3,11.121617831024556,+fuel
+maize_meal,XGBoost,1,6.493512536926544,+rain
+maize_meal,XGBoost,2,8.653758088501908,+rain
+maize_meal,XGBoost,3,10.200997905992821,+rain
+maize_meal,XGBoost,1,6.538847918652497,all
+maize_meal,XGBoost,2,8.39317699885295,all
+maize_meal,XGBoost,3,10.484232827256251,all
+maize_meal,LightGBM,1,6.558304648321859,price_only
+maize_meal,LightGBM,2,9.858444775895746,price_only
+maize_meal,LightGBM,3,11.996536745008596,price_only
+maize_meal,LightGBM,1,6.2529747888834954,+fuel
+maize_meal,LightGBM,2,9.0836149789618,+fuel
+maize_meal,LightGBM,3,11.12104457634301,+fuel
+maize_meal,LightGBM,1,6.353177037510854,+rain
+maize_meal,LightGBM,2,8.535552897185617,+rain
+maize_meal,LightGBM,3,10.015355982484563,+rain
+maize_meal,LightGBM,1,6.535362702865058,all
+maize_meal,LightGBM,2,8.80135390226346,all
+maize_meal,LightGBM,3,10.539563489785783,all
+bread,naive,1,2.5880398589155416,-
+bread,naive,2,3.42292423740817,-
+bread,naive,3,4.003988364243732,-
+bread,rainfall rule,1,2.7756779971632235,-
+bread,rainfall rule,2,3.6773620943785166,-
+bread,rainfall rule,3,4.315220453139681,-
+bread,XGBoost,1,3.4934116376522706,price_only
+bread,XGBoost,2,4.560750101685394,price_only
+bread,XGBoost,3,5.181765091670837,price_only
+bread,XGBoost,1,3.388161396203914,+fuel
+bread,XGBoost,2,3.9770579522963083,+fuel
+bread,XGBoost,3,4.7411371849688,+fuel
+bread,XGBoost,1,3.213730043415133,+rain
+bread,XGBoost,2,4.1451221726735055,+rain
+bread,XGBoost,3,4.720862671511163,+rain
+bread,XGBoost,1,3.1946270870299567,all
+bread,XGBoost,2,4.047614809488781,all
+bread,XGBoost,3,4.716322849341683,all
+bread,LightGBM,1,3.4315970014233597,price_only
+bread,LightGBM,2,4.332539057746856,price_only
+bread,LightGBM,3,4.913790171412317,price_only
+bread,LightGBM,1,3.332855838608248,+fuel
+bread,LightGBM,2,4.219656128163963,+fuel
+bread,LightGBM,3,4.893800799496822,+fuel
+bread,LightGBM,1,3.1697348571361137,+rain
+bread,LightGBM,2,4.214207011663653,+rain
+bread,LightGBM,3,4.847419019023302,+rain
+bread,LightGBM,1,3.1565600167788808,all
+bread,LightGBM,2,4.187379840617699,all
+bread,LightGBM,3,4.842647920097067,all
+veg_oil,naive,1,3.581766646162817,-
+veg_oil,naive,2,4.702347275162443,-
+veg_oil,naive,3,5.61900753492426,-
+veg_oil,rainfall rule,1,4.081827243918048,-
+veg_oil,rainfall rule,2,5.6690115574607916,-
+veg_oil,rainfall rule,3,6.902731829518365,-
+veg_oil,XGBoost,1,5.065194991565307,price_only
+veg_oil,XGBoost,2,6.644519558429322,price_only
+veg_oil,XGBoost,3,8.218765567562658,price_only
+veg_oil,XGBoost,1,4.975073667662275,+fuel
+veg_oil,XGBoost,2,6.294991687497806,+fuel
+veg_oil,XGBoost,3,8.167966538353992,+fuel
+veg_oil,XGBoost,1,4.802357514807142,+rain
+veg_oil,XGBoost,2,6.490738555739347,+rain
+veg_oil,XGBoost,3,7.9602417053920105,+rain
+veg_oil,XGBoost,1,4.706487624547759,all
+veg_oil,XGBoost,2,6.013188376611569,all
+veg_oil,XGBoost,3,7.489732344401478,all
+veg_oil,LightGBM,1,4.790239504239124,price_only
+veg_oil,LightGBM,2,6.295181544078061,price_only
+veg_oil,LightGBM,3,7.969349694531267,price_only
+veg_oil,LightGBM,1,4.837591574863875,+fuel
+veg_oil,LightGBM,2,6.243649192961674,+fuel
+veg_oil,LightGBM,3,8.06417871036058,+fuel
+veg_oil,LightGBM,1,4.737403700165196,+rain
+veg_oil,LightGBM,2,6.3402968717245445,+rain
+veg_oil,LightGBM,3,8.001408360347222,+rain
+veg_oil,LightGBM,1,4.635579416425098,all
+veg_oil,LightGBM,2,6.4338817307343845,all
+veg_oil,LightGBM,3,7.720470540994093,all
+milk,naive,1,3.7803975509481895,-
+milk,naive,2,5.018305509435243,-
+milk,naive,3,5.372100890103911,-
+milk,rainfall rule,1,3.952173193073536,-
+milk,rainfall rule,2,5.196237433565536,-
+milk,rainfall rule,3,5.621040608511174,-
+milk,XGBoost,1,4.160175361018322,price_only
+milk,XGBoost,2,5.354661266921422,price_only
+milk,XGBoost,3,5.578156571735785,price_only
+milk,XGBoost,1,4.3828730015323,+fuel
+milk,XGBoost,2,5.578199183146541,+fuel
+milk,XGBoost,3,5.579700614840857,+fuel
+milk,XGBoost,1,4.603459808822998,+rain
+milk,XGBoost,2,5.724657763473959,+rain
+milk,XGBoost,3,6.402310569490009,+rain
+milk,XGBoost,1,4.643786439550083,all
+milk,XGBoost,2,6.424378916191895,all
+milk,XGBoost,3,7.342150169987253,all
+milk,LightGBM,1,4.379374563445018,price_only
+milk,LightGBM,2,5.531661380117513,price_only
+milk,LightGBM,3,5.5840545567711155,price_only
+milk,LightGBM,1,4.413275539704295,+fuel
+milk,LightGBM,2,5.787981907378651,+fuel
+milk,LightGBM,3,5.601696343534649,+fuel
+milk,LightGBM,1,4.742157047442761,+rain
+milk,LightGBM,2,5.817298457215011,+rain
+milk,LightGBM,3,6.195657529226877,+rain
+milk,LightGBM,1,4.842232663826639,all
+milk,LightGBM,2,6.260399543627796,all
+milk,LightGBM,3,7.2560103649329735,all

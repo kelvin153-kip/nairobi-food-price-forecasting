@@ -1,0 +1,108 @@
+
+  naive (veg_oil)
+   food model  h  naive
+veg_oil naive  1    3.6
+veg_oil naive  2    4.7
+veg_oil naive  3    5.6
+
+  XGBoost (veg_oil)
+   food   model  h  price_only  +fuel  +rain  all
+veg_oil XGBoost  1         5.1    5.0    4.8  4.7
+veg_oil XGBoost  2         6.6    6.3    6.5  6.0
+veg_oil XGBoost  3         8.2    8.2    8.0  7.5
+
+  naive (veg_oil)
+   food model  h  naive
+veg_oil naive  1    1.9
+veg_oil naive  2    3.0
+veg_oil naive  3    3.9
+
+  XGBoost (veg_oil)
+   food   model  h  price_only  +fuel  +rain  all
+veg_oil XGBoost  1         3.4    3.2    3.2  3.0
+veg_oil XGBoost  2         5.1    4.7    4.9  4.4
+veg_oil XGBoost  3         6.7    6.7    6.4  6.0
+
+  naive (maize_meal)
+      food model  h  naive
+maize_meal naive  1    5.4
+maize_meal naive  2    7.7
+maize_meal naive  3    9.8
+
+  XGBoost (maize_meal)
+      food   model  h  price_only  +fuel  +rain  all
+maize_meal XGBoost  1         6.6    6.5    6.5  6.5
+maize_meal XGBoost  2        10.1    8.5    8.7  8.4
+maize_meal XGBoost  3        11.7   11.1   10.2 10.5
+
+  naive (maize_meal)
+      food model  h  naive
+maize_meal naive  1    4.7
+maize_meal naive  2    7.4
+maize_meal naive  3    9.6
+
+  XGBoost (maize_meal)
+      food   model  h  price_only  +fuel  +rain  all
+maize_meal XGBoost  1         6.2    5.9    5.9  6.0
+maize_meal XGBoost  2        10.0    8.5    8.6  8.4
+maize_meal XGBoost  3        11.7   11.3   10.5 10.8
+
+simple average
+ h  +rain  all
+ 1    6.5  6.5
+ 2    8.7  8.4
+ 3   10.2 10.5
+
+area-weighted
+ h  +rain  all
+ 1    6.3  6.4
+ 2    8.4  8.3
+ 3   10.4 10.7
+
+  naive (maize_meal)
+      food model  h  naive
+maize_meal naive  1    4.2
+maize_meal naive  2    3.5
+maize_meal naive  3    4.6
+
+  XGBoost (maize_meal)
+      food   model  h  price_only  +fuel  +rain  all
+maize_meal XGBoost  1         5.0    5.5    6.0  5.8
+maize_meal XGBoost  2         4.1    7.4    5.8  7.5
+maize_meal XGBoost  3         5.6    9.7    6.7 10.6
+
+  naive (bread)
+ food model  h  naive
+bread naive  1    0.3
+bread naive  2    0.7
+bread naive  3    0.8
+
+  XGBoost (bread)
+ food   model  h  price_only  +fuel  +rain  all
+bread XGBoost  1         0.9    1.4    1.2  1.2
+bread XGBoost  2         1.3    2.1    1.2  1.5
+bread XGBoost  3         1.3    2.3    2.1  2.0
+
+  naive (veg_oil)
+   food model  h  naive
+veg_oil naive  1    0.7
+veg_oil naive  2    0.7
+veg_oil naive  3    0.8
+
+  XGBoost (veg_oil)
+   food   model  h  price_only  +fuel  +rain  all
+veg_oil XGBoost  1         1.5    2.1    2.4  1.7
+veg_oil XGBoost  2         2.0    2.6    2.3  2.2
+veg_oil XGBoost  3         2.2    5.2    2.7  5.2
+
+  naive (milk)
+food model  h  naive
+milk naive  1    3.5
+milk naive  2    3.9
+milk naive  3    3.7
+
+  XGBoost (milk)
+food   model  h  price_only  +fuel  +rain  all
+milk XGBoost  1         4.0    4.8    4.4  4.5
+milk XGBoost  2         5.2    5.9    6.3  5.9
+milk XGBoost  3         5.5    6.0    6.3  5.8
